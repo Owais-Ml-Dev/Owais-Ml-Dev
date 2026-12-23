@@ -1,84 +1,100 @@
+<!-- HEADER: name, one-line role, contact links -->
 <div align="center">
-  <h1>Hi there, I am Owais Shaikh! 👋</h1>
-  <h3>AI and Machine Learning Engineer</h3>
-  <p>
-    <b>Specializing in Deep Learning, NLP, and Computer Vision</b><br>
-    <i>"Building AI systems from first principles — prioritizing architectural intuition over black box usage."</i>
-  </p>
 
-  <a href="mailto:owais.shaikh.ml.engineer@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/owais-shk/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+# Owais Shaikh
+
+**AI/ML Engineer focused on LLM applications**
+
+I build LLM-powered backends in Python: validated outputs, safe actions, tested code.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/mohammed-owais-shaikh-ai/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:owais.shaikh.ml.engineer@gmail.com)
+
 </div>
 
----
+<!-- ABOUT: current role, current focus, location -->
+- **Now:** Junior AI/ML Engineer at Fidar Imex, Mumbai
+- **Building:** [AI Manager](https://github.com/Owais-Ml-Dev/AI_Manager), a task manager you talk to in plain language
+- **Learning next:** RAG, LLM evaluation and AI agents
 
-### 👨‍💻 Engineering Philosophy
+<!-- FEATURED PROJECT: diagram renders natively on GitHub -->
+## Featured: AI Manager
 
-I am a Computer Science Engineer specializing in AI and Machine Learning from M. H. Saboo Siddik College of Engineering. 
+An assistant backend where the LLM only interprets the request. Python validates it, and nothing is written until the user confirms.
 
-My work is defined by a refusal to treat models as black boxes. I focus on implementing architectures from the ground up to master tensor level dynamics, optimization bottlenecks, and convergence behavior. Whether developing GPT style transformers or audio processing pipelines, my goal is to build robust, scalable systems grounded in solid theory and rigorous engineering practice.
+```mermaid
+flowchart LR
+    A[User message] --> B[Gemini<br/>intent to JSON]
+    B --> C[Pydantic<br/>validation]
+    C -->|details missing| D[Ask a follow-up]
+    D --> A
+    C -->|read-only| G[Answer]
+    C -->|change| E[User confirms]
+    E --> F[(PostgreSQL)]
+    F --> G
+    R[(Redis<br/>conversation state)] -.-> C
+```
 
-* 🔭 **Focus Areas:** Deepening expertise in Large Language Model internals and high performance production pipelines.
-* 🏆 **Leadership:** Led multidisciplinary teams to the Grand Finale of Smart India Hackathon 2023 and secured National 2nd Runner Up honors at CIIA.
-* 💼 **Experience:** Developed data driven insights as a Data Science Intern at Oasis Infobyte.
+<!-- Collapsible sections: click to expand -->
+<details>
+<summary><b>How it works</b></summary>
+<br/>
 
----
+- **Reliability:** falls back across three Gemini models when one runs out of quota, with timeouts and retries
+- **Conversation:** multi-turn state in Redis, with follow-up questions, task selection and confirmation
+- **Backend:** async FastAPI, SQLAlchemy, Alembic migrations and JWT verification
+- **Features:** recurring tasks, time-zone-aware reminders, push notifications and analytics
+- **Status:** backend built and tested; Android app and deployment are next
 
-### 🛠️ Technical Arsenal
+</details>
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages & Frameworks** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-1E8CBE?style=flat-square&logo=xgboost&logoColor=white) |
-| **Data Science** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
-| **Vision & Tools** | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
-| **Cloud & Ecosystem** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
+<!-- OTHER PROJECTS -->
+## More projects
 
----
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [GPT-Style Transformer](https://github.com/Owais-Ml-Dev/GPT-built-from-Scratch) | GPT-2 architecture coded in PyTorch, loaded with pretrained 124M weights and instruction fine-tuned on 40,000 samples | PyTorch, tiktoken |
+| [Speech Emotion Recognition](https://github.com/Owais-Ml-Dev/Speech-Emotion-Recognition-with-librosa) | Compares CNN and LSTM models across four public speech datasets | TensorFlow, Librosa |
 
-### 🚀 Featured Engineering Projects
+<details>
+<summary><b>Earlier work</b></summary>
+<br/>
 
-#### 🧠 [GPT Style Language Model from Scratch](https://github.com/Owais-Ml-Dev/GPT-from-Scratch/tree/main)
-Implemented a decoder only transformer to dissect the internal mechanics of generative AI. 
-* **Technical Depth:** Developed multi head causal self attention, learned positional encodings, and residual connections without relying on high level transformer abstractions.
-* **Optimization:** Fine tuned training stability using AdamW and implemented diverse inference strategies including Temperature and Top K sampling.
+- [Drowsiness Detection](https://github.com/Owais-Ml-Dev/Drowsiness-Detection-System): webcam eye-state monitoring with audio alerts
+- [Attendance System](https://github.com/Owais-Ml-Dev/Attendance_System): face recognition attendance synced to Firebase
+- [Movie Recommender](https://github.com/Owais-Ml-Dev/Movie-Recomendation-System-): content-based recommendations using cosine similarity
 
-#### 🎙️ [Speech Emotion Recognition System](https://github.com/Owais-Shaikh-0786/Speech-Emotion-Recognition-with-librosa)
-Built an end to end signal processing and classification pipeline to detect emotional states in human speech.
-* **Feature Engineering:** Extracted Mel Frequency Cepstral Coefficients (MFCCs), Zero Crossing Rate, and Root Mean Square energy using Librosa.
-* **Architecture:** Conducted comparative analysis between CNNs for spatial acoustic textures and LSTMs for modeling temporal emotional flow.
+</details>
 
-#### 👁️ [Real Time Drowsiness Detection](https://github.com/Owais-Shaikh-0786/Drowsiness-Detection-System)
-Designed a safety critical computer vision system to monitor driver alertness and mitigate road accidents.
-* **Core Logic:** Leveraged OpenCV and Haar Cascades for precise facial landmark tracking.
-* **Deployment:** Integrated a deep learning classification head with Streamlit to provide a seamless, real time monitoring interface.
+<!-- STACK: only tools that appear in the repositories -->
+## Stack
 
-#### 📅 [AI Powered Attendance System](https://github.com/Owais-Shaikh-0786/Attendance_System)
-Developed a scalable automated logging system using real time face recognition and cloud synchronization.
-* **Integration:** Coupled OpenCV with the face recognition library to generate biometric encodings, storing data in Firebase for persistent, real time access.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
----
+<!-- BACKGROUND: education, awards, certificates -->
+<details>
+<summary><b>Education and achievements</b></summary>
+<br/>
 
-### 🏆 Impact and Leadership
+- **BTech, Computer Science (AI & ML)**, M. H. Saboo Siddik College of Engineering, 2025, CGPI 8.44
+- **Smart India Hackathon 2023, Grand Finalist:** led a team of six building sign-language-to-speech gloves ([certificate](https://drive.google.com/file/d/1aAw4brjEdgk7V-FAcAVVH7JtOih5kpQw/view))
+- **CIIA National Competition, 2nd Runner-Up:** led a team of four building a legal document automation platform ([certificate](https://drive.google.com/file/d/1UBc7V9H57dBHvH4cNDfI0Xs84NKO-uLJ/view))
+- **Supervised Machine Learning**, DeepLearning.AI ([certificate](https://coursera.org/share/6fc2caaafbe5025d0a9ce586ebe9ec89))
 
-* **Smart India Hackathon 2023 Grand Finalist:** Led a team of six to engineer AI Powered Smart Gloves. [[Certificate]](https://drive.google.com/file/d/1aAw4brjEdgk7V-FAcAVVH7JtOih5kpQw/view?usp=drive_link)
-* **National 2nd Runner Up (CIIA):** Spearheaded the development of a legal document automation platform, reducing manual processing time by 70%. [[Certificate]](https://drive.google.com/file/d/1UBc7V9H57dBHvH4cNDfI0Xs84NKO-uLJ/view?usp=drive_link)
-* **Project Deep Blue:** Orchestrated a team of four to build a meeting productivity suite that automates transcription and summarization with 90% information retention.
+</details>
 
----
-
-### 📜 Certifications
-
-* **[Supervised Machine Learning: Regression and Classification](https://coursera.org/share/6fc2caaafbe5025d0a9ce586ebe9ec89)** – DeepLearning.AI
-* **[Crash Course on Python](https://www.coursera.org/account/accomplishments/verify/5RYTEF7DSG4Y)** – Google (part of IT Automation Professional Certificate)
-
----
-
+<!-- ACTIVITY: image made daily by .github/workflows/snake.yml; switches with light/dark theme -->
 <div align="center">
-  <a href="https://github.com/Owais-Ml-Dev">
-    <img src="https://img.shields.io/github/followers/Owais-Ml-Dev?label=Follow&style=social" />
-  </a>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owais-Ml-Dev/Owais-Ml-Dev/output/github-snake-dark.svg" />
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/Owais-Ml-Dev/Owais-Ml-Dev/output/github-snake.svg" />
+</picture>
 </div>
