@@ -5,7 +5,7 @@
 
 **AI/ML Engineer focused on LLM applications**
 
-I build LLM-powered backends in Python: validated outputs, safe actions, tested code.
+I work on transformers, LLM fine-tuning and Python backends.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/mohammed-owais-shaikh-ai/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:owais.shaikh.ml.engineer@gmail.com)
@@ -14,42 +14,10 @@ I build LLM-powered backends in Python: validated outputs, safe actions, tested 
 
 <!-- ABOUT: current role, current focus, location -->
 - **Now:** Junior AI/ML Engineer at Fidar Imex, Mumbai
-- **Building:** [AI Manager](https://github.com/Owais-Ml-Dev/AI_Manager), a task manager you talk to in plain language
 - **Learning next:** RAG, LLM evaluation and AI agents
 
-<!-- FEATURED PROJECT: diagram renders natively on GitHub -->
-## Featured: AI Manager
-
-An assistant backend where the LLM only interprets the request. Python validates it, and nothing is written until the user confirms.
-
-```mermaid
-flowchart LR
-    A[User message] --> B[Gemini<br/>intent to JSON]
-    B --> C[Pydantic<br/>validation]
-    C -->|details missing| D[Ask a follow-up]
-    D --> A
-    C -->|read-only| G[Answer]
-    C -->|change| E[User confirms]
-    E --> F[(PostgreSQL)]
-    F --> G
-    R[(Redis<br/>conversation state)] -.-> C
-```
-
-<!-- Collapsible sections: click to expand -->
-<details>
-<summary><b>How it works</b></summary>
-<br/>
-
-- **Reliability:** falls back across three Gemini models when one runs out of quota, with timeouts and retries
-- **Conversation:** multi-turn state in Redis, with follow-up questions, task selection and confirmation
-- **Backend:** async FastAPI, SQLAlchemy, Alembic migrations and JWT verification
-- **Features:** recurring tasks, time-zone-aware reminders, push notifications and analytics
-- **Status:** backend built and tested; Android app and deployment are next
-
-</details>
-
-<!-- OTHER PROJECTS -->
-## More projects
+<!-- PROJECTS: main work first, older work collapsed -->
+## Projects
 
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
@@ -66,7 +34,7 @@ flowchart LR
 
 </details>
 
-<!-- STACK: only tools that appear in the repositories -->
+<!-- STACK: tools I use -->
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
