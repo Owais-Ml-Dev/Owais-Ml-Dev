@@ -22,16 +22,19 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 | `4` | **Fine-tune** | 40,000 instruction samples with loss masking and early stopping |
 | `5` | **Generate** | Temperature and top-k sampling |
 
+<!-- TOOLKIT: tool badges -->
+### Toolkit
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
 <!-- MORE: click to expand -->
-<details>
-<summary>LLM toolkit</summary>
-<br/>
-
-**Models:** PyTorch, tiktoken, Gemini API<br/>
-**Backends:** Python, FastAPI, PostgreSQL, Redis, Pytest
-
-</details>
-
 <details>
 <summary>Before LLMs</summary>
 <br/>
